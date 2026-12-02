@@ -12,3 +12,15 @@ rename the directory :
 ```powershell
 Rename-Item "C:\Temp\Reports" "OldReports"
 ```
+
+# Onliners
+
+```powershell
+Get-NetAdapter | Select-Object Name, Status, LinkSpeed, MacAddress
+```
+
+# Network 
+information about wifi :
+```powershell
+netsh wlan show interfaces
+```
