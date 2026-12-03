@@ -19,8 +19,20 @@ Rename-Item "C:\Temp\Reports" "OldReports"
 Get-NetAdapter | Select-Object Name, Status, LinkSpeed, MacAddress
 ```
 
+які пристрої бачив у мережі :
+
+```powershell
+Get-NetNeighbor -State Reachable,Stale | Select-Object IPAddress, LinkLayerAddress
+```
+
+
 # Network 
 information about wifi :
 ```powershell
 netsh wlan show interfaces
 ```
+получити конфігурацію:
+```powershell
+Get-NetIPConfiguration
+```
+
